@@ -8,6 +8,8 @@ export type PortfolioProject = {
   viewAccessNote?: string;
 };
 
+export const cvFileUrl = "/cv%20pdf/nkazimulo-cv%20(1).pdf";
+
 export const skillGroups = [
   {
     number: "01",
